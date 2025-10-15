@@ -1,0 +1,26 @@
+[project]
+name = "intelligent-docs-rag"
+version = "0.1.0"
+description = "RAG pipeline for geological reports with FastAPI backend"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.2",
+    "uvicorn==0.31.0",
+    "python-dotenv",
+    "langchain",
+    "chromadb",
+    "pymupdf",
+    "sentence-transformers",
+    "watchdog",
+    "pydantic",
+    "requests",
+    "numpy>=2.3.3",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "black",
+    "ruff",
+    "pytest"
+]
